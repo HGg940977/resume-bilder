@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Builder - Professional Templates</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-file-alt"></i>
+                <span>AI Resume Builder</span>
+            </div>
+            <button class="mobile-nav-toggle" onclick="toggleMobileNav()">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav class="nav" id="mobile-nav">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="contact.html" class="nav-link">Contact Us</a>
+                <a href="privacy.html" class="nav-link">Privacy Policy</a>
+                <a href="terms.html" class="nav-link">Terms of Service</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Create Professional Resumes with AI</h1>
+                <p>Choose from our collection of professionally designed templates and let AI help you create the
+                    perfect resume in minutes.</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Templates</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">10K+</span>
+                        <span class="stat-label">Resumes Created</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">95%</span>
+                        <span class="stat-label">Success Rate</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Templates Section -->
+    <section class="templates-section">
+        <div class="container">
+            <h2>Choose Your Perfect Template</h2>
+            <p class="section-subtitle">Professional templates designed to help you stand out</p>
+
+            <div class="templates-grid">
+                <!-- Free Templates -->
+                <div class="template-card free" onclick="selectTemplate('modern-minimal', true)">
+                    <div class="template-preview">
+                        <div class="template-image modern-minimal-preview"></div>
+                        <div class="template-overlay">
+                            <span class="template-type free-badge">Free</span>
+                        </div>
+                    </div>
+                    <div class="template-info">
+                        <h3>Modern Minimal</h3>
+                        <p>Clean and professional design</p>
+                        <button class="btn btn-primary">Use Template</button>
+                    </div>
+                </div>
+
+                <div class="template-card free" onclick="selectTemplate('classic-elegant', true)">
+                    <div class="template-preview">
+                        <div class="template-image classic-elegant-preview"></div>
+                        <div class="template-overlay">
+                            <span class="template-type free-badge">Free</span>
+                        </div>
+                    </div>
+                    <div class="template-info">
+                        <h3>Classic Elegant</h3>
+                        <p>Timeless and sophisticated</p>
+                        <button class="btn btn-primary">Use Template</button>
+                    </div>
+                </div>
+
+                <div class="template-card free" onclick="selectTemplate('creative-bold', true)">
+                    <div class="template-preview">
+                        <div class="template-image creative-bold-preview"></div>
+                        <div class="template-overlay">
+                            <span class="template-type free-badge">Free</span>
+                        </div>
+                    </div>
+                    <div class="template-info">
+                        <h3>Creative Bold</h3>
+                        <p>Stand out with creativity</p>
+                        <button class="btn btn-primary">Use Template</button>
+                    </div>
+                </div>
+
+                <!-- Paid Templates -->
+                <div class="template-card paid" onclick="selectTemplate('executive-premium', false)">
+                    <div class="template-preview">
+                        <div class="template-image executive-premium-preview"></div>
+                        <div class="template-overlay">
+                            <span class="template-type paid-badge">Premium</span>
+                        </div>
+                    </div>
+                    <div class="template-info">
+                        <h3>Executive Premium</h3>
+                        <p>Executive-level sophistication</p>
+                        <div class="price">$49</div>
+                        <button class="btn btn-secondary">Buy Template</button>
+                    </div>
+                </div>
+
+                <div class="template-card paid" onclick="selectTemplate('tech-innovator', false)">
+                    <div class="template-preview">
+                        <div class="template-image tech-innovator-preview"></div>
+                        <div class="template-overlay">
+                            <span class="template-type paid-badge">Premium</span>
+                        </div>
+                    </div>
+                    <div class="template-info">
+                        <h3>Tech Innovator</h3>
+                        <p>Perfect for tech professionals</p>
+                        <div class="price">$49</div>
+                        <button class="btn btn-secondary">Buy Template</button>
+                    </div>
+                </div>
+
+                <div class="template-card paid" onclick="selectTemplate('designer-portfolio', false)">
+                    <div class="template-preview">
+                        <div class="template-image designer-portfolio-preview"></div>
+                        <div class="template-overlay">
+                            <span class="template-type paid-badge">Premium</span>
+                        </div>
+                    </div>
+                    <div class="template-info">
+                        <h3>Designer Portfolio</h3>
+                        <p>Showcase your creativity</p>
+                        <div class="price">$49</div>
+                        <button class="btn btn-secondary">Buy Template</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <h2>Why Choose Our AI Resume Builder?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-magic"></i>
+                    <h3>AI-Powered</h3>
+                    <p>Smart suggestions and content optimization</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-download"></i>
+                    <h3>Multiple Formats</h3>
+                    <p>Download as PDF or high-quality image</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Mobile Friendly</h3>
+                    <p>Create and edit on any device</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Secure</h3>
+                    <p>Your data stays on your device</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AI Resume Builder</h3>
+                    <p>Create professional resumes with the power of AI</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="pricing.html">Pricing</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AI Resume Builder. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

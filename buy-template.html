@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buy Premium Template - AI Resume Builder</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-file-alt"></i>
+                <span>AI Resume Builder</span>
+            </div>
+            <button class="mobile-nav-toggle" onclick="toggleMobileNav()">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav class="nav" id="mobile-nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="contact.html" class="nav-link">Contact Us</a>
+                <a href="privacy.html" class="nav-link">Privacy Policy</a>
+                <a href="terms.html" class="nav-link">Terms of Service</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="buy-template-container">
+            <div class="template-preview-section">
+                <h1>Premium Template Preview</h1>
+                <p>Get access to this exclusive premium template and create a standout resume</p>
+
+                <div class="template-preview-large">
+                    <div class="template-preview executive-premium-preview"></div>
+                    <div class="template-overlay">
+                        <span class="template-type paid-badge">Premium</span>
+                    </div>
+                </div>
+
+                <div class="template-details">
+                    <h2 id="template-name">Executive Premium</h2>
+                    <p id="template-description">Executive-level sophistication with modern design elements</p>
+                    <div class="template-features">
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Professional Layout</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>AI-Powered Content</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Multiple Export Formats</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Lifetime Access</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="purchase-section">
+                <div class="pricing-card">
+                    <div class="price-header">
+                        <h2>Premium Template</h2>
+                        <div class="price">$49</div>
+                        <p class="price-subtitle">One-time payment</p>
+                    </div>
+
+                    <div class="price-features">
+                        <div class="feature-item">
+                            <i class="fas fa-star"></i>
+                            <span>Premium Design Template</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-magic"></i>
+                            <span>AI-Powered Content Suggestions</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-download"></i>
+                            <span>PDF & Image Downloads</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-edit"></i>
+                            <span>Unlimited Edits</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Secure Payment</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-infinity"></i>
+                            <span>Lifetime Access</span>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary btn-large" onclick="purchaseTemplate()">
+                        <i class="fas fa-credit-card"></i>
+                        Purchase Template
+                    </button>
+
+                    <div class="guarantee">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>30-Day Money Back Guarantee</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Testimonials -->
+        <section class="testimonials-section">
+            <h2>What Our Users Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"The premium templates are absolutely worth it. My resume looks professional and I got more
+                            interview calls!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <span>Software Engineer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"The AI suggestions helped me highlight my achievements better. Highly recommended!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Michael Chen</h4>
+                            <span>Product Manager</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Clean design and easy to customize. The premium templates stand out from the competition."
+                        </p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Emily Rodriguez</h4>
+                            <span>Marketing Director</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AI Resume Builder</h3>
+                    <p>Create professional resumes with the power of AI</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="pricing.html">Pricing</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AI Resume Builder. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Template information
+        const templateInfo = {
+            'executive-premium': {
+                name: 'Executive Premium',
+                description: 'Executive-level sophistication with modern design elements',
+                price: 49
+            },
+            'tech-innovator': {
+                name: 'Tech Innovator',
+                description: 'Perfect for technology professionals and innovators',
+                price: 49
+            },
+            'designer-portfolio': {
+                name: 'Designer Portfolio',
+                description: 'Showcase your creativity with this stunning design',
+                price: 49
+            }
+        };
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function () {
+            const urlParams = new URLSearchParams(window.location.search);
+            const templateName = urlParams.get('template') || 'executive-premium';
+
+            // Update template information
+            const template = templateInfo[templateName];
+            if (template) {
+                document.getElementById('template-name').textContent = template.name;
+                document.getElementById('template-description').textContent = template.description;
+
+                // Update preview
+                const previewElement = document.querySelector('.template-preview-large .template-preview');
+                if (previewElement) {
+                    previewElement.className = `template-preview ${templateName}-preview`;
+                }
+            }
+        });
+
+        // Purchase template function
+        function purchaseTemplate() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const templateName = urlParams.get('template') || 'executive-premium';
+
+            // Initialize Razorpay payment
+            const options = {
+                key: "rzp_test_51H1234567890", // Demo test key
+                amount: 4900, // Amount in paise (49 USD = 4900 paise)
+                currency: "INR",
+                name: "AI Resume Builder",
+                description: `Premium Template: ${templateInfo[templateName].name}`,
+                image: "https://example.com/logo.png",
+                handler: function (response) {
+                    // Payment successful
+                    showMessage('Payment successful! Redirecting to form...', 'success');
+                    setTimeout(() => {
+                        window.location.href = `form.html?template=${templateName}&paid=true`;
+                    }, 2000);
+                },
+                prefill: {
+                    name: "",
+                    email: "",
+                    contact: ""
+                },
+                theme: {
+                    color: "#667eea"
+                },
+                modal: {
+                    ondismiss: function () {
+                        console.log('Payment modal closed');
+                    }
+                }
+            };
+
+            const rzp = new Razorpay(options);
+            rzp.open();
+        }
+
+        // Show message function
+        function showMessage(message, type) {
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `${type}-message`;
+            messageDiv.textContent = message;
+            messageDiv.style.position = 'fixed';
+            messageDiv.style.top = '20px';
+            messageDiv.style.right = '20px';
+            messageDiv.style.zIndex = '10000';
+            messageDiv.style.padding = '1rem';
+            messageDiv.style.borderRadius = '5px';
+            messageDiv.style.color = type === 'success' ? '#155724' : '#721c24';
+            messageDiv.style.backgroundColor = type === 'success' ? '#d4edda' : '#f8d7da';
+            messageDiv.style.border = `1px solid ${type === 'success' ? '#c3e6cb' : '#f5c6cb'}`;
+
+            document.body.appendChild(messageDiv);
+
+            setTimeout(() => {
+                messageDiv.remove();
+            }, 3000);
+        }
+    </script>
+</body>
+
+</html>
